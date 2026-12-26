@@ -15,12 +15,9 @@ AgentPro CRM is an Android productivity app for managing client relationships, i
 
 ## Download the APK
 
-1. Open [GitHub Actions](https://github.com/Zen-Too/agentprocrm-android/actions/workflows/android-apk.yml).
-2. Select a successful **Build Android APK** run.
-3. Download **agentpro-crm-debug-apk** from Artifacts.
-4. Extract the downloaded ZIP to find **app-debug.apk**.
+[Download app-debug.apk directly](https://github.com/Zen-Too/agentprocrm-android/releases/download/v0.1.0-debug/app-debug.apk) from the [public release](https://github.com/Zen-Too/agentprocrm-android/releases/tag/v0.1.0-debug). No GitHub account is required.
 
-The APK is a debug build intended for testing. The CI workflow currently builds with Android SDK 36.
+This is a debug build intended for testing. Android may ask you to allow installation from your browser or file manager. The CI workflow currently builds with Android SDK 36.
 
 ## Project source
 
